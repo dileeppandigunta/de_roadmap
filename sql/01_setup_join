@@ -1,0 +1,36 @@
+CREATE TABLE departments (
+  dept_id     INT PRIMARY KEY,
+  dept_name   VARCHAR(20),
+  head_emp_id INT,
+  budget      INT
+);
+
+INSERT INTO departments VALUES
+(1,'IT',3,5000000),
+(2,'HR',10,1500000),
+(3,'Finance',8,2000000),
+(4,'Sales',7,3000000),
+(5,'Admin',12,1000000),
+(6,'Marketing',NULL,1200000),
+(7,'Legal',NULL,800000);
+
+CREATE TABLE project_assignments (
+  assign_id    INT PRIMARY KEY,
+  emp_id       INT,
+  project_name VARCHAR(30),
+  hours        INT
+);
+
+INSERT INTO project_assignments VALUES
+(1,1,'Payroll Migration',120),
+(2,3,'Payroll Migration',80),
+(3,3,'Data Lake',150),
+(4,6,'Data Lake',110),
+(5,16,'Data Lake',200),
+(6,16,'Sales Dashboard',90),
+(7,7,'Sales Dashboard',60),
+(8,4,'Audit 2026',140),
+(9,15,'Audit 2026',130),
+(10,8,'Audit 2026',50),
+(11,14,'Payroll Migration',70),
+(12,19,'Sales Dashboard',45);
